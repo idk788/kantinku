@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f8f7f3" id="metaThemeColor" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="KantinKu" />
+  <title>KantinKu — Pesan Kantin Tanpa Antre</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=8" />
+</head>
+<body>
+  <div class="page-bg">
+    <main class="app-shell" id="appShell">
+      <div class="app-viewport" id="appViewport">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+
+      <!-- Bottom Navigation (3 Tabs: Menu, Pesanan, Profil) -->
+      <nav class="bottom-nav" id="bottomNav" aria-label="Navigasi Aplikasi" hidden>
+        <button type="button" class="nav-item is-active" data-nav="menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 7h18M6 7V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-12" />
+            <path d="M10 12h4" />
+          </svg>
+          <span>Menu</span>
+        </button>
+        <button type="button" class="nav-item" data-nav="orders">
+          <div class="nav-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="5" y="3" width="14" height="18" rx="2" />
+              <path d="M9 8h6M9 12h6M9 16h4" />
+            </svg>
+            <span class="nav-dot" id="navOrderDot" hidden></span>
+          </div>
+          <span>Pesanan</span>
+        </button>
+        <button type="button" class="nav-item" data-nav="profile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6" />
+          </svg>
+          <span>Profil</span>
+        </button>
+      </nav>
+
+      <!-- Bottom Sheet / Modal Overlay -->
+      <div class="sheet-backdrop" id="sheetBackdrop" hidden>
+        <div class="sheet-panel" id="sheetPanel" role="dialog" aria-modal="true"></div>
+      </div>
+
+      <!-- Toast Feedback -->
+      <div class="toast" id="appToast" role="status" aria-live="polite" hidden></div>
+    </main>
+  </div>
+
+  <script src="app.js?v=8"></script>
+</body>
+</html>
