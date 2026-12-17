@@ -1,0 +1,26 @@
+{
+  "name": "KantinKu — Pesan Kantin Tanpa Antre",
+  "short_name": "KantinKu",
+  "description": "Cek stok porsi & antrean per makanan secara langsung, bayar QRIS terverifikasi otomatis, dan dapatkan notifikasi estimasi matang.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101013",
+  "theme_color": "#101013",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
